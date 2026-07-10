@@ -1,0 +1,27 @@
+{
+  "other": {
+    "gamesetcuadvancedbossbar.boss.minhealth": "AdavancedBossBar | Boss minimum health",
+    "gamesetcuadvancedbossbar.boss.minhealthdsc": "Creatures with maximum health at or above this value are treated as bosses.",
+    "gamesetcuadvancedbossbar.boss.maxdistance": "AdavancedBossBar | Boss display distance",
+    "gamesetcuadvancedbossbar.boss.maxdistancedsc": "Boss health bars are only shown while the boss is within this world distance from the player.",
+    "gamesetcuadvancedbossbar.display.name": "AdavancedBossBar | Show boss name",
+    "gamesetcuadvancedbossbar.display.namedsc": "Displays the boss name above the health bar.",
+    "gamesetcuadvancedbossbar.display.percenthealth": "AdavancedBossBar | Show boss health percent",
+    "gamesetcuadvancedbossbar.display.percenthealthdsc": "Appends the boss health percentage to the boss name line.",
+    "gamesetcuadvancedbossbar.display.integerhealth": "AdavancedBossBar | Show boss health numbers",
+    "gamesetcuadvancedbossbar.display.integerhealthdsc": "Displays current/max boss health in the middle of the bar.",
+    "gamesetcuadvancedbossbar.display.namefontsize": "AdavancedBossBar | Boss name font size",
+    "gamesetcuadvancedbossbar.display.namefontsizedsc": "Controls the font size used for the boss name and percentage text.",
+    "gamesetcuadvancedbossbar.display.healthfontsize": "AdavancedBossBar | Boss health font size",
+    "gamesetcuadvancedbossbar.display.healthfontsizedsc": "Controls the font size used for the current/max health text inside the bar.",
+    "gamesetcuadvancedbossbar.display.scale": "AdavancedBossBar | Boss bar scale",
+    "gamesetcuadvancedbossbar.display.scaledsc": "Float pixel scale used to render the boss bar art. 1 keeps the source image size. Supports Float",
+    "gamesetcuadvancedbossbar.position.offsetx": "AdavancedBossBar | Boss bar X offset",
+    "gamesetcuadvancedbossbar.position.offsetxdsc": "Horizontal boss bar offset in pixels. Positive values move it right.",
+    "gamesetcuadvancedbossbar.position.offsety": "AdavancedBossBar | Boss bar Y offset",
+    "gamesetcuadvancedbossbar.position.offsetydsc": "Vertical boss bar offset in pixels. Positive values move it down.",
+    "gamesetcuadvancedbossbar.display.barskin": "AdavancedBossBar | Default boss bar",
+    "gamesetcuadvancedbossbar.display.barskindsc": "Selects the boss bar skin used by default.",
+    "gamesetcuadvancedbossbar.display.barskinDefault": "Default"
+  }
+}

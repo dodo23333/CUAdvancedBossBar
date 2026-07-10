@@ -1,0 +1,27 @@
+{
+  "other": {
+    "gamesetcuadvancedbossbar.boss.minhealth": "进阶Boss血条 | Boss最低生命值",
+    "gamesetcuadvancedbossbar.boss.minhealthdsc": "最大生命值达到或超过此数值的生物会被视为Boss",
+    "gamesetcuadvancedbossbar.boss.maxdistance": "进阶Boss血条 | Boss显示距离",
+    "gamesetcuadvancedbossbar.boss.maxdistancedsc": "只有当Boss与玩家的世界距离小于等于此数值时才显示血条",
+    "gamesetcuadvancedbossbar.display.name": "进阶Boss血条 | 显示Boss名称",
+    "gamesetcuadvancedbossbar.display.namedsc": "在血条上方显示Boss名称",
+    "gamesetcuadvancedbossbar.display.percenthealth": "进阶Boss血条 | 显示Boss生命值百分比",
+    "gamesetcuadvancedbossbar.display.percenthealthdsc": "在Boss名称后追加生命值百分比",
+    "gamesetcuadvancedbossbar.display.integerhealth": "进阶Boss血条 | 显示Boss生命值数字",
+    "gamesetcuadvancedbossbar.display.integerhealthdsc": "在血条中间以 当前生命值/最大生命值 的形式显示生命值",
+    "gamesetcuadvancedbossbar.display.namefontsize": "进阶Boss血条 | Boss名称字体大小",
+    "gamesetcuadvancedbossbar.display.namefontsizedsc": "控制Boss名称和百分比文本使用的字体大小",
+    "gamesetcuadvancedbossbar.display.healthfontsize": "进阶Boss血条 | Boss生命值字体大小",
+    "gamesetcuadvancedbossbar.display.healthfontsizedsc": "控制血条内部 当前生命值/最大生命值 文本使用的字体大小",
+    "gamesetcuadvancedbossbar.display.scale": "进阶Boss血条 | Boss血条缩放",
+    "gamesetcuadvancedbossbar.display.scaledsc": "Boss血条美术资源的浮点数像素缩放1, 表示保持源图尺寸，支持小数",
+    "gamesetcuadvancedbossbar.position.offsetx": "进阶Boss血条 | Boss血条 X 偏移",
+    "gamesetcuadvancedbossbar.position.offsetxdsc": "Boss血条水平偏移，单位为像素正数向右移动",
+    "gamesetcuadvancedbossbar.position.offsety": "进阶Boss血条 | Boss血条 Y 偏移",
+    "gamesetcuadvancedbossbar.position.offsetydsc": "Boss血条垂直偏移，单位为像素正数向下移动",
+    "gamesetcuadvancedbossbar.display.barskin": "进阶Boss血条 | Boss默认血条",
+    "gamesetcuadvancedbossbar.display.barskindsc": "选择默认使用的Boss血条样式",
+    "gamesetcuadvancedbossbar.display.barskinDefault": "默认"
+  }
+}
